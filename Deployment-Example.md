@@ -24,6 +24,4 @@
 * The server orchestrates the deployment of multiple blockchains
 * The controller provides:
     * The dashboard to display status information about the blockchain
-    * The docker registry which provides the Docker images for all the software deployed on the nodes (incl. the controller itself)
-    * The etcd database to act as service discovery for the blockchain nodes
 * The mining nodes verify and store transaction in the blockchain using the geth Ethereum client
